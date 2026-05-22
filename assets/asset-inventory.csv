@@ -1,0 +1,5 @@
+Asset Name,IP Address,OS,Owner,Criticality
+DC01,192.168.100.50,Windows Server 2022,Admin,Critical
+WIN10-CLIENT,192.168.100.30,Windows 10,User,High
+Kali,192.168.100.10,Kali Linux,Security Tester,Medium
+Wazuh Server,192.168.100.20,Ubuntu 22.04,Security Analyst,High

@@ -1,0 +1,5 @@
+Asset,Threat,Vulnerability,Impact,Probability,RiskScore,ExistingControls,ProposedControls,RiskOwner,ReviewDate
+DC01,Kerberoasting,RC4 encryption enabled,High,High,12,Audit events (4769),Disable RC4, set AES only,Security Team,2026-06-01
+svc_sql,Weak password,Password "Password123!",High,High,12,None,Reset to 25-char random,Security Team,2026-06-01
+Windows 10 client,Missing patches,No updates for 60 days,Medium,Medium,9,Windows Update manual,Scheduled WSUS,IT Team,2026-06-15
+SMB,Man-in-the-middle,SMB signing disabled,Medium,Medium,9,None,Enable SMB signing via GPO,Admin,2026-06-30
